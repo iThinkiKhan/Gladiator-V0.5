@@ -2,7 +2,7 @@
 
 > **Historical record.** This repository documents how Gladiator was developed, from the first frame in the box through the early rail, deck and mast redesigns (to late October 2026). It is a snapshot of the process and is no longer updated.
 >
-> **The finished first robot is [Gladiator-Skeletal](https://github.com/iThinkiKhan/Gladiator-Skeletal)** (V1): the final printed parts, power cassette, power distribution, upgraded mast, current firmware and documentation, ready for other makers to use. Start there to build or study the robot. Come here for the story of how it got there.
+> **The finished first robot is [Gladiator-V1-Skeletal](https://github.com/iThinkiKhan/Gladiator-V1-Skeletal)** (V1): the final printed parts, power cassette, power distribution, upgraded mast, current firmware and documentation, ready for other makers to use. Start there to build or study the robot. Come here for the story of how it got there.
 
 <p align="center"><img src="photos/05-robot-v2/20261026_121446.jpg" alt="Gladiator" width="440"></p>
 
