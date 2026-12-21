@@ -1,5 +1,9 @@
 # Gladiator
 
+> **Historical record.** This repository documents how Gladiator was developed, from the first frame in the box through the early rail, deck and mast redesigns (to late October 2026). It is a snapshot of the process and is no longer updated.
+>
+> **The finished first robot is [Gladiator-Skeletal](https://github.com/iThinkiKhan/Gladiator-Skeletal)** (V1): the final printed parts, power cassette, power distribution, upgraded mast, current firmware and documentation, ready for other makers to use. Start there to build or study the robot. Come here for the story of how it got there.
+
 <p align="center"><img src="photos/05-robot-v2/20261026_121446.jpg" alt="Gladiator" width="440"></p>
 
 Gladiator started with me looking for a way to spend 50 bucks of Father's Day money. I found DFRobot's Black Gladiator — a bare frame, track, and motor assembly — along with a laser sensing board. I knew I'd have a lot of fun experimenting with it, but I had no particular direction. That's where the corny name came from.
@@ -27,7 +31,7 @@ Getting there meant learning JST connectors and headers, building an expandable 
 - **Multiple processors working together:** The S3 at the back is the primary coordinator, the C6 next to it handles networking, and the camera board controls the display in the mast.
 - **Access for maintenance:** The driver mounts, rails, and deck are designed to leave room for tools and make the electronics easier to get to.
 
-## Current status
+## Status when this snapshot was taken (October 2026)
 
 All of its current features are working, although the Dupont connections still cause some reliability issues.
 
